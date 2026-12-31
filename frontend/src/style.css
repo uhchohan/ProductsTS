@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font:
+    15px "Segoe UI",
+    sans-serif;
+  color: #12353a;
+  background: #f6f9f8;
+}
+section {
+  display: grid;
+  grid-template-columns: 44% auto;
+  min-height: 100vh;
+  background: white;
+}
+aside {
+  position: relative;
+  background: #093940;
+  color: white;
+  padding: 9%;
+  overflow: hidden;
+}
+strong,
+.row,
+button,
+header,
+a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+strong {
+  font-size: 25px;
+  letter-spacing: -1px;
+}
+svg {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+}
+strong svg {
+  background: #79e6c7;
+  color: #093940;
+  border-radius: 11px;
+  padding: 6px;
+  width: 38px;
+  height: 38px;
+}
+aside div {
+  margin-top: 20%;
+  position: relative;
+  z-index: 1;
+}
+aside > svg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 42%;
+}
+h1 {
+  font-size: 5vw;
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+  margin: 20px 0;
+}
+small {
+  color: #137665;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+aside small {
+  color: #79e6c7;
+}
+article {
+  display: grid;
+  place-items: center;
+  padding: 32px;
+}
+form {
+  width: min(390px, 100%);
+}
+h2 {
+  font-size: 34px;
+  letter-spacing: -1.2px;
+  margin: 12px 0;
+}
+p,
+center,
+label small,
+.person small {
+  color: #627779;
+  font-weight: 400;
+  letter-spacing: normal;
+  display: block;
+  margin: 7px 0 30px;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 20px;
+}
+input,
+select,
+button {
+  font: inherit;
+  border-radius: 9px;
+  padding: 14px;
+  border: 1px solid #cfdbda;
+  background: white;
+  color: inherit;
+}
+input,
+select {
+  width: 100%;
+  margin-top: 8px;
+  font-weight: 400;
+  outline-color: #108372;
+}
+button,
+a {
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+  justify-content: center;
+}
+button {
+  background: #087563;
+  color: white;
+  border: none;
+}
+button:hover,
+a:hover {
+  opacity: 0.76;
+}
+form > button:not(.link) {
+  width: 100%;
+}
+center {
+  margin: 24px 0;
+  font-size: 14px;
+}
+.link,
+a {
+  display: inline-flex;
+  background: none;
+  color: #087563;
+  padding: 6px;
+}
+footer {
+  color: #b63232;
+  margin: 20px 0;
+}
+header {
+  padding: 18px 6%;
+  gap: 3vw;
+  background: white;
+  border-bottom: 1px solid #dee8e6;
+  flex-wrap: wrap;
+}
+header button,
+.row > button:first-of-type:not(.link),
+span {
+  margin-left: auto;
+}
+header a:not(.active) {
+  color: #697c80;
+}
+main {
+  max-width: 980px;
+  margin: 6vh auto;
+  padding: 0 20px;
+  overflow-wrap: anywhere;
+}
+.card,
+dialog {
+  padding: 24px;
+  background: white;
+  border: 1px solid #dee8e6;
+  border-radius: 16px;
+  margin-top: 20px;
+  color: inherit;
+}
+dialog {
+  margin: auto;
+  width: min(450px, 95%);
+}
+dialog::backdrop {
+  background: #092f3966;
+}
+.person {
+  padding: 16px 0;
+  border-bottom: 1px solid #edf0ef;
+}
+.person small {
+  margin: 3px 0;
+}
+.person:last-child {
+  border: none;
+}
+b,
+span {
+  background: #ddf5ed;
+  color: #126456;
+  border-radius: 24px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+b {
+  padding: 12px 16px;
+}
+@media (max-width: 720px) {
+  section {
+    display: block;
+  }
+  aside {
+    padding: 24px;
+  }
+  aside div,
+  aside > svg,
+  b {
+    display: none;
+  }
+  header {
+    font-size: 12px;
+    gap: 4px;
+  }
+  header strong {
+    width: 100%;
+  }
+  .card {
+    padding: 12px;
+  }
+  .person {
+    gap: 3px;
+  }
+  h2 {
+    font-size: 27px;
+  }
+}

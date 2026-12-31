@@ -1,0 +1,59 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.stats h2 {
+  font-size: clamp(20px, 3vw, 30px);
+}
+.stats .card:first-child {
+  background: #093940;
+  color: white;
+}
+.catalog {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+td,
+th {
+  padding: 15px 6px;
+  border-bottom: 1px solid #e4eceb;
+}
+th {
+  color: #587070;
+  font-size: 13px;
+}
+td:first-child {
+  font-weight: 600;
+  min-width: 130px;
+}
+td small {
+  display: block;
+  padding: 6px 0 0 24px;
+  letter-spacing: 1px;
+}
+td:not(:first-child) {
+  white-space: nowrap;
+}
+td:last-child,
+th:last-child {
+  text-align: right;
+}
+@media (max-width: 620px) {
+  .stats {
+    display: block;
+  }
+  .stats .card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+  .stats h2 {
+    margin: 0;
+  }
+}
